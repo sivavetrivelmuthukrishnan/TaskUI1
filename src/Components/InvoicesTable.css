@@ -1,0 +1,78 @@
+.invoice-card {
+  background: #2a2a3c;
+  border-radius: 16px;
+  padding: 20px;
+  color: #fff;
+}
+
+.invoice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.invoice-subtitle {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.invoice-report {
+  font-size: 13px;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.invoice-table th {
+  text-align: left;
+  font-size: 13px;
+  opacity: 0.6;
+  padding-bottom: 10px;
+}
+
+.invoice-table td {
+  padding: 12px 0;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.customer-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.paid {
+  background: rgba(0, 200, 100, 0.2);
+  color: #4cd964;
+}
+
+.status.unpaid {
+  background: rgba(255, 100, 80, 0.2);
+  color: #ff6b6b;
+}
+
+.more {
+  color: #6c63ff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
